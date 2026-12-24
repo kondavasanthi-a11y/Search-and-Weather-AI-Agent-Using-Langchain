@@ -1,0 +1,12 @@
+.env
+research/.env
+@"
+.venv/
+.venv311/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.vscode/
+"@ | Out-File -Encoding utf8 .gitignore
